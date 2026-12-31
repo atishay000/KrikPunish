@@ -1,0 +1,63 @@
+name: KrikPunish
+main: com.krik.punish.Main
+version: "2.0.0"
+api: ["1.0.0"]
+author: BigAtishay
+description: GamePE Rule-Code Ban, Mute, Kick, Kill & Rules Plugin for Nukkit-MOT
+
+commands:
+  rules:
+    description: View all server rules and rule codes
+    usage: "/rules"
+    aliases: ["rule"]
+    permission: krikpunish.rules
+  ban:
+    description: Ban a player using a rule number
+    usage: "/ban <player> [time] <ruleCode>"
+    permission: krikpunish.ban
+  unban:
+    description: Unban a player
+    usage: "/unban <player>"
+    aliases: ["pardon"]
+    permission: krikpunish.unban
+  mute:
+    description: Mute a player using a rule number
+    usage: "/mute <player> [time] <ruleCode>"
+    permission: krikpunish.mute
+  unmute:
+    description: Unmute a player
+    usage: "/unmute <player>"
+    permission: krikpunish.unmute
+  kick:
+    description: Kick a player using a rule number
+    usage: "/kick <player> <ruleCode>"
+    permission: krikpunish.kick
+  kill:
+    description: Kill a player using a rule number
+    usage: "/kill <player> <ruleCode>"
+    permission: krikpunish.kill
+  kp:
+    description: Reload KrikPunish configs
+    usage: "/kp reload"
+    permission: krikpunish.admin
+
+permissions:
+  krikpunish.rules:
+    description: Allow viewing /rules
+    default: true
+  krikpunish.ban:
+    default: op
+  krikpunish.unban:
+    default: op
+  krikpunish.mute:
+    default: op
+  krikpunish.unmute:
+    default: op
+  krikpunish.kick:
+    default: op
+  krikpunish.kill:
+    default: op
+  krikpunish.bypass:
+    default: op
+  krikpunish.admin:
+    default: op
