@@ -1,5 +1,6 @@
 package com.krik.punish;
 
+import cn.nukkit.command.SimpleCommandMap;
 import cn.nukkit.Player;
 import cn.nukkit.command.Command;
 import cn.nukkit.command.CommandMap;
@@ -54,7 +55,7 @@ public class Main extends PluginBase implements Listener {
         String[] oldCmds = {"ban", "ban-ip", "pardon", "unban", "mute", "unmute", "kick", "kill", "rules"};
         for (String name : oldCmds) {
             Command ex = map.getCommand(name);
-            if (ex != null && !(ex instanceof PluginCommand && ((PluginCommand<?>) ex).getPlugin() == this)) {
+            if (ex != null && !(ex instanceof PluginCommand && ((PluginCommand<?>) ex).((SimpleCommandMap) map).getCommands() == this)) {
                 map.getCommands().remove(name);
             }
         }
