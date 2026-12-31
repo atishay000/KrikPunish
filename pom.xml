@@ -9,24 +9,24 @@
     <packaging>jar</packaging>
 
     <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+</properties>
 
     <repositories>
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
-    </repositories>
+    <repository>
+        <id>repo-lanink-cn</id>
+        <url>https://repo.lanink.cn/repository/maven-public/</url>
+    </repository>
+</repositories>
 
     <dependencies>
-        <dependency>
-            <groupId>com.github.MemoriesOfTime</groupId>
-            <artifactId>Nukkit-MOT</artifactId>
-            <version>master-SNAPSHOT</version>
-            <scope>provided</scope>
-        </dependency>
-    </dependencies>
+    <dependency>
+        <groupId>cn.nukkit</groupId>
+        <artifactId>Nukkit</artifactId>
+        <version>MOT-SNAPSHOT</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 </project>
