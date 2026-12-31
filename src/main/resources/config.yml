@@ -1,0 +1,36 @@
+# KrikPunish Configuration (Nukkit-MOT)
+settings:
+  broadcast-punishments: true
+
+# Sirf yahan likhe Rule Numbers hi /ban, /mute, /kick, /kill mein chalenge!
+rules:
+  "1.1":
+    reason: "Chat Spamming or Flooding"
+    default-duration: "30m"
+  "1.2":
+    reason: "Abusive Language or Disrespect"
+    default-duration: "2h"
+  "1.3":
+    reason: "Advertising Other Servers or Links"
+    default-duration: "7d"
+  "2.1":
+    reason: "Using Hacks / Cheats / Killaura"
+    default-duration: "perm"
+  "2.2":
+    reason: "Bug Abuse or Exploiting Glitches"
+    default-duration: "7d"
+  "2.3":
+    reason: "Scamming Players"
+    default-duration: "14d"
+  "2.4":
+    reason: "Griefing or Stealing Outside Rules"
+    default-duration: "3d"
+  "2.5":
+    reason: "Bypassing Ban or Mute with Alt Account"
+    default-duration: "perm"
+  "3.1":
+    reason: "AFK Farming or Blocking Area"
+    default-duration: "10m"
+  "3.2":
+    reason: "Disobeying Staff Instructions"
+    default-duration: "1h"
