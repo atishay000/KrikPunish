@@ -1,8 +1,9 @@
 name: KrikPunish
 main: com.krik.punish.Main
-version: 2.1.0
+version: 2.2.0
 api: ["1.0.0", "1.0.14", "2.0.0"]
 author: KrikCraft
+depend: [EssentialsNK]
 load: POSTWORLD
 
 commands:
@@ -35,6 +36,21 @@ commands:
     description: Kill a player
     usage: /kill <player>
     permission: krikpunish.kill
+  sethome:
+    description: Open SetHome UI menu
+    usage: /sethome
+    aliases: [createhome]
+    permission: essentialsnk.sethome
+  home:
+    description: Open Homes UI menu
+    usage: /home
+    aliases: [homes]
+    permission: essentialsnk.home
+  setwarp:
+    description: Open SetWarp UI menu
+    usage: /setwarp
+    aliases: [createwarp]
+    permission: essentialsnk.setwarp
 
 permissions:
   krikpunish.rules:
@@ -50,4 +66,10 @@ permissions:
   krikpunish.kick:
     default: op
   krikpunish.kill:
+    default: op
+  essentialsnk.sethome:
+    default: true
+  essentialsnk.home:
+    default: true
+  essentialsnk.setwarp:
     default: op
