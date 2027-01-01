@@ -1,0 +1,123 @@
+menu:
+  main-title: "&d✦ &5KRIKCRAFT &d✦ &fSERVER RULES"
+  main-content: "&7Choose a category:"
+  btn-server-rules: "&f✦ SERVER RULES"
+  btn-game-rules: "&f⚔ GAME RULES"
+  btn-chat-rules: "&f✎ CHAT RULES"
+  btn-back: "&eBack"
+  btn-close: "&cClose"
+  title-server-rules: "&fSERVER RULES"
+  title-game-rules: "&fGAME RULES"
+  title-chat-rules: "&fCHAT RULES"
+
+messages:
+  only-player: "&cYe command sirf in-game player chala sakta hai."
+  invalid-time: "&cInvalid time! Use 1s to 10mo (Example: 30m, 12h, 3d, 10mo)."
+  invalid-rule: "&cInvalid rule number! Valid numbers: &e1.1-1.8&c, &e2.1-2.9&c, &e3.1-3.9"
+  player-offline: "&cPlayer online nahi hai."
+
+  ban-usage: "&cUsage: /ban <player> <time> <rule_number> (Example: /ban Steve 3d 2.1)"
+  ban-screen: "&cYou are BANNED!\n&7Reason: &f%reason%\n&7Duration: &e%time%"
+  ban-login-screen: "&cYou are BANNED from this server!\n&7Rule: &f%reason%\n&7Time Left: &e%time%"
+  ban-broadcast: "&c[Punish] &f%player% &7was banned for &e%time% &7| Rule: &f%reason%"
+
+  unban-usage: "&cUsage: /unban <player>"
+  not-banned: "&cPlayer &f%player% &cbanned nahi hai."
+  unban-success: "&aPlayer &f%player% &ako unban kar diya gaya hai."
+
+  mute-usage: "&cUsage: /mute <player> <time> <rule_number> (Example: /mute Steve 30m 3.1)"
+  mute-target: "&cYou have been MUTED for &e%time% &7| Rule: &f%reason%"
+  mute-chat-blocked: "&cYou are MUTED! &7Rule: &f%reason% &7| Time Left: &e%time%"
+  mute-broadcast: "&e[Punish] &f%player% &7was muted for &e%time% &7| Rule: &f%reason%"
+
+  unmute-usage: "&cUsage: /unmute <player>"
+  not-muted: "&cPlayer &f%player% &cmuted nahi hai."
+  unmute-target: "&aYou have been unmuted!"
+  unmute-success: "&aPlayer &f%player% &ako unmute kar diya gaya hai."
+
+  kick-usage: "&cUsage: /kick <player> <rule_number> (Example: /kick Steve 1.1)"
+  kick-screen: "&cYou were KICKED!\n&7Rule: &f%reason%"
+  kick-broadcast: "&6[Punish] &f%player% &7was kicked | Rule: &f%reason%"
+
+  kill-usage: "&cUsage: /kill <player>"
+  kill-success: "&aKilled &f%player%"
+
+rules:
+  "1.1":
+    reason: "1.1 - Respect (Respect players and staff)"
+    menu: "&b1.1 - Respect &fRespect players and staff. &7(Up to 30m Mute - No Warning)"
+  "1.2":
+    reason: "1.2 - Cheating (No hacks, cheats, or unfair modifications)"
+    menu: "&b1.2 - Cheating &fNo hacks, cheats, or unfair modifications. &7(Up to 3 Days Ban - No Warning)"
+  "1.3":
+    reason: "1.3 - Exploits (Do not abuse bugs, glitches, or exploits)"
+    menu: "&b1.3 - Exploits &fDo not abuse bugs, glitches, or exploits. &7(Up to 3 Days Ban + Warning)"
+  "1.4":
+    reason: "1.4 - Advertising (No advertising other servers or services)"
+    menu: "&b1.4 - Advertising &fNo advertising other servers or services. &7(Up to 3 Days Ban - No Warning)"
+  "1.5":
+    reason: "1.5 - Scamming (Do not intentionally scam or deceive players)"
+    menu: "&b1.5 - Scamming &fDo not intentionally scam or deceive players. &7(Up to 3 Days Ban + Warning)"
+  "1.6":
+    reason: "1.6 - Trolling (Do not intentionally ruin the experience of other players)"
+    menu: "&b1.6 - Trolling &fDo not intentionally ruin the experience of other players. &7(Up to 3 Days Ban + Warning)"
+  "1.7":
+    reason: "1.7 - Harassment (No bullying, threats, or targeted harassment)"
+    menu: "&b1.7 - Harassment &fNo bullying, threats, or targeted harassment. &7(Up to 3 Days Ban + Warning)"
+  "1.8":
+    reason: "1.8 - Punishment Evasion (Do not bypass bans, mutes, or other punishments)"
+    menu: "&b1.8 - Punishment Evasion &fDo not bypass bans, mutes, or other punishments. &7(Up to 3 Days Ban - No Warning)"
+  "2.1":
+    reason: "2.1 - Hacking (No combat hacks, x-ray, fly, reach, kill-aura, or similar cheats)"
+    menu: "&c2.1 - Hacking &fNo combat hacks, x-ray, fly, reach, kill-aura, or similar cheats. &7(Up to 3 Days Ban - No Warning)"
+  "2.2":
+    reason: "2.2 - Duplication (No item, money, or resource duplication)"
+    menu: "&c2.2 - Duplication &fNo item, money, or resource duplication. &7(Up to 3 Days Ban - No Warning)"
+  "2.3":
+    reason: "2.3 - Bug Abuse (Do not use bugs to gain an unfair advantage)"
+    menu: "&c2.3 - Bug Abuse &fDo not use bugs to gain an unfair advantage. &7(Up to 3 Days Ban + Warning)"
+  "2.4":
+    reason: "2.4 - Griefing (Do not destroy protected builds or server property)"
+    menu: "&c2.4 - Griefing &fDo not destroy protected builds or server property. &7(Up to 3 Days Ban + Warning)"
+  "2.5":
+    reason: "2.5 - Stealing (Do not steal from protected or claimed areas)"
+    menu: "&c2.5 - Stealing &fDo not steal from protected or claimed areas. &7(Up to 3 Days Ban + Warning)"
+  "2.6":
+    reason: "2.6 - Protection Bypass (Do not bypass claims, regions, or protection systems)"
+    menu: "&c2.6 - Protection Bypass &fDo not bypass claims, regions, or protection systems. &7(Up to 3 Days Ban - No Warning)"
+  "2.7":
+    reason: "2.7 - Lag Abuse (Do not intentionally cause excessive server lag)"
+    menu: "&c2.7 - Lag Abuse &fDo not intentionally cause excessive server lag. &7(Up to 3 Days Ban - No Warning)"
+  "2.8":
+    reason: "2.8 - PvP Exploits (Do not abuse glitches or unfair mechanics during PvP)"
+    menu: "&c2.8 - PvP Exploits &fDo not abuse glitches or unfair mechanics during PvP. &7(Up to 3 Days Ban + Warning)"
+  "2.9":
+    reason: "2.9 - Punishment Abuse (Do not ban, mute, or kick any player without a valid reason)"
+    menu: "&c2.9 - Punishment Abuse &fDo not ban, mute, or kick any player without a valid reason. &7(Ban Time up to 3 Days + Warning)"
+  "3.1":
+    reason: "3.1 - Spam (Do not spam or flood the chat)"
+    menu: "&e3.1 - Spam &fDo not spam or flood the chat. &7(Up to 30m Mute - No Warning)"
+  "3.2":
+    reason: "3.2 - Caps (Do not excessively use CAPS)"
+    menu: "&e3.2 - Caps &fDo not excessively use CAPS. &7(Up to 30m Mute - No Warning)"
+  "3.3":
+    reason: "3.3 - Harassment (No bullying, threats, or targeted insults)"
+    menu: "&e3.3 - Harassment &fNo bullying, threats, or targeted insults. &7(Up to 3 Days Ban + Warning)"
+  "3.4":
+    reason: "3.4 - Inappropriate Content (No inappropriate or sexual content)"
+    menu: "&e3.4 - Inappropriate Content &fNo inappropriate or sexual content. &7(Up to 3 Days Ban - No Warning)"
+  "3.5":
+    reason: "3.5 - Advertising (No advertising other servers or services)"
+    menu: "&e3.5 - Advertising &fNo advertising other servers or services. &7(Up to 3 Days Ban - No Warning)"
+  "3.6":
+    reason: "3.6 - Filter Bypass (Do not intentionally bypass the chat filter)"
+    menu: "&e3.6 - Filter Bypass &fDo not intentionally bypass the chat filter. &7(Up to 30m Mute - No Warning)"
+  "3.7":
+    reason: "3.7 - Impersonation (Do not pretend to be staff or another player)"
+    menu: "&e3.7 - Impersonation &fDo not pretend to be staff or another player. &7(Up to 3 Days Ban + Warning)"
+  "3.8":
+    reason: "3.8 - Disruption (Do not intentionally disrupt chat or conversations)"
+    menu: "&e3.8 - Disruption &fDo not intentionally disrupt chat or conversations. &7(Up to 30m Mute - No Warning)"
+  "3.9":
+    reason: "3.9 - Begging for Ranks (Do not beg staff or other players for ranks)"
+    menu: "&e3.9 - Begging for Ranks &fDo not beg staff or other players for ranks. &7(Up to 30m Mute - No Warning)"
