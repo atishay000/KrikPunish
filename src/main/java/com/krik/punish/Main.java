@@ -6,6 +6,7 @@ import cn.nukkit.command.Command;
 import cn.nukkit.command.CommandMap;
 import cn.nukkit.command.CommandSender;
 import cn.nukkit.command.PluginCommand;
+import cn.nukkit.command.SimpleCommandMap;
 import cn.nukkit.event.EventHandler;
 import cn.nukkit.event.EventPriority;
 import cn.nukkit.event.Listener;
@@ -234,7 +235,9 @@ public class Main extends PluginBase implements Listener {
             Command existing = map.getCommand(name);
             if (existing != null && !(existing instanceof PluginCommand && ((PluginCommand<?>) existing).getPlugin() == this)) {
                 existing.unregister(map);
-                map.getCommands().remove(name);
+                if (map instanceof SimpleCommandMap simpleMap) {
+                    simpleMap.getCommands().remove(name);
+                }
             }
         }
 
