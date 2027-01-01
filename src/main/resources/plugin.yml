@@ -1,9 +1,9 @@
 name: KrikPunish
 main: com.krik.punish.Main
-version: 2.3.0
+version: 2.4.0
 api: ["1.0.0", "1.0.14", "2.0.0"]
 author: KrikCraft
-depend: [EssentialsNK]
+softdepend: [EssentialsNK]
 load: POSTWORLD
 
 commands:
