@@ -10,8 +10,35 @@ menu:
   title-game-rules: "&c⚔ ɢᴀᴍᴇ ʀᴜʟᴇꜱ ⚔"
   title-chat-rules: "&e✎ ᴄʜᴀᴛ ʀᴜʟᴇꜱ ✎"
 
+home-menu:
+  sethome-title: "&b✦ ꜱᴇᴛ ʜᴏᴍᴇ ✦"
+  sethome-label: "&7» ᴇɴᴛᴇʀ ʜᴏᴍᴇ ɴᴀᴍᴇ:"
+  sethome-placeholder: "e.g. base, farm"
+  sethome-empty: "&8[&cʜᴏᴍᴇ&8] &cᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ʜᴏᴍᴇ ɴᴀᴍᴇ!"
+  home-title: "&a✦ ʏᴏᴜʀ ʜᴏᴍᴇꜱ ✦"
+  home-content: "&7» ᴄʟɪᴄᴋ ᴀ ʜᴏᴍᴇ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ:"
+  home-empty-content: "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ʜᴏᴍᴇꜱ ꜱᴇᴛ ʏᴇᴛ!\n&7ᴄʟɪᴄᴋ ʙᴇʟᴏᴡ ᴛᴏ ᴄʀᴇᴀᴛᴇ ᴏɴᴇ."
+  home-button-format: "&a⌂ %home%\n&7ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ"
+  btn-add-home: "&b+ ꜱᴇᴛ ɴᴇᴡ ʜᴏᴍᴇ"
+  btn-del-home: "&c- ᴅᴇʟᴇᴛᴇ ʜᴏᴍᴇ"
+  delhome-title: "&c✦ ᴅᴇʟᴇᴛᴇ ʜᴏᴍᴇ ✦"
+  delhome-content: "&7» ᴄʟɪᴄᴋ ᴀ ʜᴏᴍᴇ ᴛᴏ &cᴅᴇʟᴇᴛᴇ&7:"
+  delhome-empty-content: "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ʜᴏᴍᴇꜱ ᴛᴏ ᴅᴇʟᴇᴛᴇ!"
+  delhome-button-format: "&c✖ %home%\n&7ᴄʟɪᴄᴋ ᴛᴏ ᴅᴇʟᴇᴛᴇ"
+
+warp-menu:
+  setwarp-title: "&d✦ ꜱᴇᴛ ᴡᴀʀᴘ ✦"
+  setwarp-label: "&7» ᴇɴᴛᴇʀ ᴡᴀʀᴘ ɴᴀᴍᴇ:"
+  setwarp-placeholder: "e.g. spawn, pvp, shop"
+  setwarp-empty: "&8[&cᴡᴀʀᴘ&8] &cᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ᴡᴀʀᴘ ɴᴀᴍᴇ!"
+  delwarp-title: "&c✦ ᴅᴇʟᴇᴛᴇ ᴡᴀʀᴘ ✦"
+  delwarp-content: "&7» ᴄʟɪᴄᴋ ᴀ ᴡᴀʀᴘ ᴛᴏ &cᴅᴇʟᴇᴛᴇ&7:"
+  delwarp-empty-content: "&cɴᴏ ᴡᴀʀᴘꜱ ꜰᴏᴜɴᴅ ᴏɴ ᴛʜɪꜱ ꜱᴇʀᴠᴇʀ!"
+  delwarp-button-format: "&c✖ %warp%\n&7ᴄʟɪᴄᴋ ᴛᴏ ᴅᴇʟᴇᴛᴇ"
+
 messages:
   only-player: "&8[&cᴘᴜɴɪꜱʜ&8] &cᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ ᴄᴀɴ ᴏɴʟʏ ʙᴇ ᴜꜱᴇᴅ ɪɴ-ɢᴀᴍᴇ."
+  no-permission: "&8[&cᴘᴜɴɪꜱʜ&8] &cʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ!"
   invalid-time: "&8[&cᴘᴜɴɪꜱʜ&8] &cɪɴᴠᴀʟɪᴅ ᴅᴜʀᴀᴛɪᴏɴ! ᴜꜱᴇ &e1s &cᴛᴏ &e10mo &7(ᴇ.ɢ. 30m, 12h, 3d)."
   invalid-rule: "&8[&cᴘᴜɴɪꜱʜ&8] &cɪɴᴠᴀʟɪᴅ ʀᴜʟᴇ ɴᴜᴍʙᴇʀ! ᴠᴀʟɪᴅ: &e1.1-1.8&7, &e2.1-2.9&7, &e3.1-3.9"
   player-offline: "&8[&cᴘᴜɴɪꜱʜ&8] &cᴘʟᴀʏᴇʀ ɪꜱ ɴᴏᴛ ᴏɴʟɪɴᴇ!"
