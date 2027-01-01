@@ -1,6 +1,6 @@
 name: KrikPunish
 main: com.krik.punish.Main
-version: 2.2.0
+version: 2.3.0
 api: ["1.0.0", "1.0.14", "2.0.0"]
 author: KrikCraft
 depend: [EssentialsNK]
@@ -46,11 +46,21 @@ commands:
     usage: /home
     aliases: [homes]
     permission: essentialsnk.home
+  delhome:
+    description: Open Delete Home UI menu
+    usage: /delhome
+    aliases: [remhome, rmhome]
+    permission: essentialsnk.delhome
   setwarp:
     description: Open SetWarp UI menu
     usage: /setwarp
     aliases: [createwarp]
     permission: essentialsnk.setwarp
+  delwarp:
+    description: Open Delete Warp UI menu
+    usage: /delwarp
+    aliases: [remwarp, rmwarp]
+    permission: essentialsnk.delwarp
 
 permissions:
   krikpunish.rules:
@@ -71,5 +81,9 @@ permissions:
     default: true
   essentialsnk.home:
     default: true
+  essentialsnk.delhome:
+    default: true
   essentialsnk.setwarp:
+    default: op
+  essentialsnk.delwarp:
     default: op
